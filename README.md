@@ -19,7 +19,7 @@ The server is hosted: `https://callmemcp.com/mcp` (Streamable HTTP, no API key).
 
 ```bash
 claude plugin marketplace add radres/callmemcp
-claude plugin install callmemcp@callmemcp
+claude plugin install callmemcp-phone@callmemcp
 ```
 
 Or just the MCP server:
